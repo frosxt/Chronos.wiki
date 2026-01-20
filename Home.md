@@ -11,8 +11,8 @@ Chronos is a lightweight, high-performance Java scheduling library. It provides 
 
 ## Navigation
 
-*   [Getting Started](https://github.com/frosxt/Chronos/wiki/Getting-Started) - Installation and basic usage.
-*   [Core Concepts](https://github.com/frosxt/Chronos/wiki/Core-Concepts) - Understanding Schedulers, Tasks, and Triggers.
-*   [Cron Syntax](https://github.com/frosxt/Chronos/wiki/Cron-Syntax) - Supported cron format and examples.
-*   [Resilience Patterns](https://github.com/frosxt/Chronos/wiki/Resilience-Patterns) - Configuring retries and failure handling.
-*   [Observability](https://github.com/frosxt/Chronos/wiki/Observability) - Monitoring your scheduler.
+*   **[[Getting Started]]**: - Installation and basic usage.
+*   **[[Core Concepts]]**: - Understanding Schedulers, Tasks, and Triggers.
+*   **[[Cron Syntax]]**: - Supported cron format and examples.
+*   **[[Resilience Patterns]]**: - Configuring retries and failure handling.
+*   **[[Observability]]**: - Monitoring your scheduler.

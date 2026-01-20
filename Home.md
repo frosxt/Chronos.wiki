@@ -16,3 +16,5 @@ Chronos is a lightweight, high-performance Java scheduling library. It provides 
 *   **[[Cron Syntax]]**: - Supported cron format and examples.
 *   **[[Resilience Patterns]]**: - Configuring retries and failure handling.
 *   **[[Observability]]**: - Monitoring your scheduler.
+*   **[[Threading Model]]** - Configuring thread pools and concurrency
+*   **[[Comparisons]]**: - Chronos vs SES vs Quartz
